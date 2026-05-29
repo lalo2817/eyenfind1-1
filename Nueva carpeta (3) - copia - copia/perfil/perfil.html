@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Eyefind</title>
+    
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <link rel="stylesheet" href="perfil.css">
+    <link rel="icon" type="image/jpeg" href="imagen/favicon.png">
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="home-icon-container">
+            <a href="../menu/menu.html" class="home-link">
+                <svg class="home-svg" viewBox="0 0 24 24">
+                    <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                </svg>
+            </a>
+        </div>
+        <h1 class="main-title">INFORMACION DE TU PERFIL</h1>
+    </header>
+
+    <div class="profile-container">
+        
+        <div class="profile-upper-grid">
+            
+            <main class="main-card">
+                <div class="profile-photo-wrapper">
+                    <div class="profile-photo-placeholder">
+                        <span>TU FOTO</span>
+                    </div>
+                </div>
+
+                <div class="profile-details-wrapper">
+                    <h2 class="username-display">TU NOMBRE DE USUARIO</h2>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <span class="stat-label">Amigos</span>
+                            <span class="stat-value">100</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Publicaciones</span>
+                            <span class="stat-value">2</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-label">Nivel</span>
+                            <span class="stat-value">3</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <aside class="description-sidebar">
+                <h3 class="section-subtitle">Descripción</h3>
+                
+                <div class="desc-item">
+                    <div class="desc-icon">🎂</div>
+                    <p>CUMPLEAÑOS EL 3 DE ENERO</p>
+                </div>
+                <div class="desc-item">
+                    <div class="desc-icon">📚</div>
+                    <p>ME GUSTA ESTUDIAR</p>
+                </div>
+                <div class="desc-item">
+                    <div class="desc-icon">⚽</div>
+                    <p>ME GUSTA JUGAR FUTBOL</p>
+                </div>
+            </aside>
+
+        </div>
+
+        <section class="publications-section">
+            <h3 class="publications-heading">Publicaciones</h3>
+            
+            <div class="publications-grid">
+                
+                <div class="pub-card image-pub">
+                    <div class="pub-media-placeholder">
+                        <span class="pub-type-tag">FOTO</span>
+                    </div>
+                </div>
+
+                <div class="pub-card image-pub">
+                    <div class="pub-media-placeholder">
+                        <span class="pub-type-tag">FOTO</span>
+                    </div>
+                </div>
+
+                <div class="pub-card image-pub">
+                    <div class="pub-media-placeholder">
+                        <span class="pub-type-tag">FOTO</span>
+                    </div>
+                </div>
+
+                <div class="pub-card video-pub">
+                    <div class="pub-media-placeholder">
+                        <div class="play-button-icon"></div>
+                        <span class="pub-type-tag">VIDEO</span>
+                    </div>
+                </div>
+
+                <div class="pub-card image-pub">
+                    <div class="pub-media-placeholder">
+                        <span class="pub-type-tag">FOTO</span>
+                    </div>
+                </div>
+
+                <div class="pub-card video-pub">
+                    <div class="pub-media-placeholder">
+                        <div class="play-button-icon"></div>
+                        <span class="pub-type-tag">VIDEO</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <script src="perfil.js"></script>
+</body>
+</html>

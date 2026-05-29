@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EyEnfind - Videos</title>
+    
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <link rel="stylesheet" href="videos.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+</head>
+<body>
+    
+    <div id="start-overlay" class="start-overlay">
+        <button class="start-btn">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <span>Ver Videos con Sonido</span>
+        </button>
+    </div>
+
+    <header class="navbar">
+        <div class="logo-container">
+            <img src="imagenes/mascota.jpeg" alt="Logo" class="logo-img">
+            <span class="logo-text">EYENFIND</span>
+        </div>
+        <div class="nav-buttons">
+            <a href="../menu/menu.html" class="nav-btn btn-home"><img src="emoticonos/inicio.png" alt="Inicio"></a>
+            <a href="#" class="nav-btn btn-add"><img src="emoticonos/publicar.png" alt="Publicar"></a>
+        </div>
+    </header>
+
+    <main class="video-container">
+
+        <section class="video-card">
+            <video src="videossimulacion/video 1.mp4" loop playsinline></video>
+            
+            <div class="video-overlay">
+                <div class="user-info">
+                    <img src="imagenes/mascota.jpeg" alt="Usuario" class="avatar">
+                    <span class="username">@usuario_1</span>
+                    <button class="btn-follow">Seguir</button>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="action-btn btn-like" onclick="toggleLike(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span class="like-count">1.2k</span>
+                    </button>
+                    <button class="action-btn btn-comment">
+                        <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+                        <span>45</span>
+                    </button>
+                </div>
+
+                <div class="nav-arrows">
+                    <button class="arrow-btn" onclick="scrollParaVideo('prev')"><img src="emoticonos/arriba.png" alt="Arriba"></button>
+                    <button class="arrow-btn" onclick="scrollParaVideo('next')"><img src="emoticonos/abajo.png" alt="Abajo"></button>
+                </div>
+
+                <div class="progress-bar-container">
+                    <span class="time-display current-time">0:00</span>
+                    <input type="range" class="progress-slider" min="0" max="100" value="0">
+                    <span class="time-display total-duration">0:00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-card">
+            <video src="videossimulacion/video 2.mp4" loop playsinline></video>
+            <div class="video-overlay">
+                <div class="user-info">
+                    <img src="imagenes/mascota.jpeg" alt="Usuario" class="avatar">
+                    <span class="username">@usuario_2</span>
+                    <button class="btn-follow">Seguir</button>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-btn btn-like" onclick="toggleLike(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span class="like-count">850</span>
+                    </button>
+                    <button class="action-btn btn-comment">
+                        <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+                        <span>12</span>
+                    </button>
+                </div>
+                <div class="nav-arrows">
+                    <button class="arrow-btn" onclick="scrollParaVideo('prev')"><img src="emoticonos/arriba.png" alt="Arriba"></button>
+                    <button class="arrow-btn" onclick="scrollParaVideo('next')"><img src="emoticonos/abajo.png" alt="Abajo"></button>
+                </div>
+                <div class="progress-bar-container">
+                    <span class="time-display current-time">0:00</span>
+                    <input type="range" class="progress-slider" min="0" max="100" value="0">
+                    <span class="time-display total-duration">0:00</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="video-card">
+            <video src="videossimulacion/video 3.mp4" loop playsinline></video>
+            <div class="video-overlay">
+                <div class="user-info">
+                    <img src="imagenes/mascota.jpeg" alt="Usuario" class="avatar">
+                    <span class="username">@usuario_3</span>
+                    <button class="btn-follow">Seguir</button>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-btn btn-like" onclick="toggleLike(this)">
+                        <svg class="heart-icon" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <span class="like-count">3.4k</span>
+                    </button>
+                    <button class="action-btn btn-comment">
+                        <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+                        <span>89</span>
+                    </button>
+                </div>
+                <div class="nav-arrows">
+                    <button class="arrow-btn" onclick="scrollParaVideo('prev')"><img src="emoticonos/arriba.png" alt="Arriba"></button>
+                    <button class="arrow-btn" onclick="scrollParaVideo('next')"><img src="emoticonos/abajo.png" alt="Abajo"></button>
+                </div>
+                <div class="progress-bar-container">
+                    <span class="time-display current-time">0:00</span>
+                    <input type="range" class="progress-slider" min="0" max="100" value="0">
+                    <span class="time-display total-duration">0:00</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="videos.js"></script>
+</body>
+</html>

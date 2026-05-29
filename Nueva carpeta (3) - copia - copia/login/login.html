@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Eyefind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+</head>
+<body>
+
+    <div class="login-container">
+        
+        <div class="left-panel">
+            <div class="welcome-content">
+                <div class="avatar-container">
+                    <img src="imagenes/mascota.jpeg" alt="Mascota Eyefind" class="avatar-img">
+                </div>
+                <h1>¡Bienvenido, mi amigo!</h1>
+                <p>Desea explorar nuevas conexiones y mirar el mundo con otros ojos. Todo comienza hoy en Eyefind.</p>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="form-container">
+                <h2>Bienvenido</h2>
+                
+                <form>
+                    <div class="input-group">
+                        <span class="icon-left">
+                            <img src="imagenes/logo de correo.png" alt="Email">
+                        </span>
+                        <input type="email" placeholder="EMAIL" required>
+                    </div>
+
+                    <div class="input-group password-group">
+                        <span class="icon-left">
+                            <img src="imagenes/logo de contraseña.png" alt="Contraseña">
+                        </span>
+                        <input type="password" id="password-field" placeholder="CONTRASEÑA" required>
+                        <span class="icon-right-lock" id="toggle-lock">
+                            <div class="lock-icon"></div>
+                        </span>
+                    </div>
+
+                    <div class="forgot-password">
+                        <a href="#">OLVIDASTE<br>TU CONTRASEÑA?</a>
+                    </div>
+
+                    <button type="submit" class="btn-primary">INICIAR SECCION</button>
+                </form>
+
+                <div class="divider">O</div>
+
+                <div class="social-buttons">
+                    <button type="button" class="btn-social">
+                        <img src="imagenes/logo de goggle.png" alt="Google">
+                        <span>GOGGLE</span>
+                    </button>
+                    <button type="button" class="btn-social">
+                        <img src="imagenes/logo de inicio correo.jpg" alt="Teléfono">
+                        <span>NUMERO TELEFONICO</span>
+                    </button>
+                </div>
+
+                <div class="register-section">
+                    <p>NO TIENES CUENTA?</p>
+                    <a href="#" class="btn-register">REGISTRATE AQUI</a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const toggleLock = document.getElementById('toggle-lock');
+        const passwordField = document.getElementById('password-field');
+
+        toggleLock.addEventListener('click', () => {
+            toggleLock.classList.toggle('locked');
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+            } else {
+                passwordField.type = 'password';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificaciones - Eyefind</title>
+    
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="noti.css">
+    <link rel="icon" type="image/jpeg" href="imagenes/favicon.png">
+</head>
+<body>
+
+    <div class="container">
+        <a href="../menu/menu.html" class="mobile-btn mobile-home">
+            <img src="emoticonos/inicio.png" alt="inicio">
+        </a>
+        <div class="mobile-btn mobile-trophy">
+            <img src="emoticonos/logros.png" alt="logros">
+        </div>
+
+        <aside class="sidebar">
+            <h1 class="sidebar-title">NOTIFICACIONES</h1>
+
+            <div class="menu-item">
+                <div class="circle-icon trophy-glow">
+                    <img src="emoticonos/logros.png" alt="logros-icon">
+                </div>
+                <h2>VER LOGROS</h2>
+            </div>
+
+            <a href="../confi/confi.html" class="menu-item" style="text-decoration: none;">
+                <div class="circle-icon brand-glow">
+                    <img src="imagenes/mascota.jpeg" alt="mascota-icon">
+                </div>
+                <h2>EYEFIND</h2>
+            </a>
+        </aside>
+
+        <main class="notifications-panel">
+            
+            <div class="desktop-home-area">
+                <a href="../menu/menu.html" class="home-box">
+                    <img src="emoticonos/inicio.png" alt="inicio-icon">
+                </a>
+            </div>
+
+            <div class="notifications-list">
+                
+                <div class="notification-card">
+                    <div class="avatar">usuario</div>
+                    <div class="notification-text">
+                        <span class="user-name">USUARIO 1</span> PUBLICÓ UNA FOTO
+                    </div>
+                </div>
+
+                <div class="notification-card">
+                    <div class="avatar">usuario</div>
+                    <div class="notification-text">
+                        <span class="user-name">USUARIO 2</span> PUBLICÓ UN VIDEO
+                    </div>
+                </div>
+
+                <div class="notification-card">
+                    <div class="avatar">usuario</div>
+                    <div class="notification-text">
+                        <span class="user-name">USUARIO 3</span> LE DIO LIKE A TU PUBLICACIÓN
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="noti.js"></script>
+</body>
+</html>

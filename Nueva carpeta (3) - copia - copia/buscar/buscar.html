@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar - EYENFIND</title>
+    
+    <script>
+        const savedTheme = localStorage.getItem('theme') || 'light';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="buscar.css">
+    <link rel="icon" href="imagenes/favicon.png">
+</head>
+<body>
+
+    <header class="header-container">
+        <a href="../menu/menu.html" class="inicio-link">
+            <div class="inicio-box">
+                <img src="emoticonos/inicio.png" alt="Inicio" class="inicio-icon">
+            </div>
+        </a>
+    </header>
+
+    <main class="search-interface">
+        <h1 class="brand-title">EYENFIND</h1>
+        <p class="search-prompt">¿Qué estás buscando hoy?</p>
+
+        <div class="search-bar-container">
+            <div class="icon-circle">
+                <img src="emoticonos/buscar.png" alt="Lupa" class="buscar-icon">
+            </div>
+            <input type="text" class="search-input" placeholder="Escribe un usuario, grupo o palabra clave..." autofocus>
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+           
+            window.addEventListener('storage', (e) => {
+                if (e.key === 'theme') {
+                    document.documentElement.setAttribute('data-theme', e.newValue || 'light');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
